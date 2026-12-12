@@ -1,0 +1,5 @@
+ip,total_failures,first_seen,last_seen,targeted_users,duration_sec,severity
+45.155.205.90,6,2026-12-12 03:05:01,2026-12-12 03:06:20,"deploy, oracle, postgres, root",79.0,HIGH
+185.220.101.5,5,2026-12-12 02:14:01,2026-12-12 02:14:55,"admin, root, test, ubuntu",54.0,HIGH
+103.45.12.88,3,2026-12-12 04:10:11,2026-12-12 04:11:20,"guest, root, user",69.0,MEDIUM
+200.12.44.19,1,2026-12-12 05:22:05,2026-12-12 05:22:05,victoria,0.0,LOW
