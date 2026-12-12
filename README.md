@@ -61,8 +61,9 @@ python src/detector.py
 ```
 
 4. Confira os resultados gerados automaticamente na pasta `output/`:
-   - `output/alerts_report.csv`: lista de IPs sinalizados, contagem de falhas e nível de severidade.
-   - `output/top_ips_chart.png`: gráfico de barras com os 10 IPs com mais tentativas falhas.
+   - : lista de IPs sinalizados, contagem de falhas e nível de severidade.
+   - : gráfico de barras com os 10 IPs com mais tentativas falhas.
+   - ![Top Offending IPs](output/top_ips_chart.png)
 
 ### Próximos Passos
 
@@ -130,7 +131,8 @@ python src/detector.py
 4. Check the generated outputs inside `output/`:
    - `output/alerts_report.csv`: flagged IPs, failure counts, and severity levels.
    - `output/top_ips_chart.png`: bar chart of the top 10 IPs with failed login attempts.
-
+   - 
+![Top Offending IPs](output/top_ips_chart.png)
 ### Roadmap
 
 - [ ] Real-time log tailing (`tail -f`) for continuous monitoring.
